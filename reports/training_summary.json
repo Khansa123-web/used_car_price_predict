@@ -1,0 +1,9 @@
+{
+    "best_parameters": {
+        "regressor__max_depth": null,
+        "regressor__min_samples_split": 10
+    },
+    "best_cv_mae": 151029.5149252207,
+    "baseline_mae": 283304.74860335194,
+    "cross_validation_folds": 5
+}
